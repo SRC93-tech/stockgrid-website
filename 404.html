@@ -37,7 +37,8 @@
     .go a:hover{border-color:rgba(45,212,191,0.5);transform:translateY(-2px);}
     .go a.main{grid-column:1/-1;background:linear-gradient(135deg,#4F46E5,#7C3AED);border:0;text-align:center;}
     @media (max-width:480px){.code{font-size:92px;}h1{font-size:26px;}.go{grid-template-columns:1fr;}}
-  </style>
+  .dym{margin:0 0 16px;font-size:16px;color:#CBD5E1}.dym a{color:#5EEAD4;font-weight:800}
+</style>
 </head>
 <body>
   <a class="top" href="/">
@@ -53,17 +54,23 @@
         <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="#818CF8" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="q" id="q">/missing-page</span></div>
         <div class="res"><div><b>No designs match</b><span>Searched all colours and sizes</span></div><span class="zero">0 pcs</span></div>
       </div>
+      <p class="dym" id="dym" hidden>Did you mean <a id="dymA" href="/"></a>?</p>
       <nav class="go" aria-label="Where to go">
         <a class="main" href="/">Back to the StockGrid home page</a>
         <a href="/#try">Try the photo demo</a>
         <a href="/#faq">Questions &amp; answers</a>
         <a href="/download/">Get the app</a>
         <a href="/privacy.html">Privacy policy</a>
+        <a href="/for/manufacturers/">For manufacturers</a>
+        <a href="/for/wholesalers/">For wholesalers</a>
+        <a href="/for/retailers/">For retail shops</a>
       </nav>
     </div>
   </main>
   <script>
-    (function(){var q=document.getElementById('q');var p=location.pathname;if(p&&p.length>1)q.textContent=decodeURIComponent(p).slice(0,60);})();
+    (function(){var q=document.getElementById('q');var p=location.pathname;if(p&&p.length>1)q.textContent=decodeURIComponent(p).slice(0,60);
+      var L=[[/priv/,'/privacy.html','the Privacy policy'],[/term/,'/terms.html','the Terms of Service'],[/delet|remov|account/,'/delete-account.html','Delete your account'],[/manuf|factory|maker/,'/for/manufacturers/','StockGrid for manufacturers'],[/whole|bulk/,'/for/wholesalers/','StockGrid for wholesalers'],[/retail|shop|store|boutique/,'/for/retailers/','StockGrid for retail shops'],[/fair|stall|kiosk/,'/fair/','the fair stall screen'],[/flyer|poster|print/,'/flyer.html','the printable flyer'],[/download|install|app|play|apk|android/,'/download/','Get the app'],[/faq|help|question|support/,'/#faq','Questions & answers'],[/price|plan|cost|trial/,'/#faq','Trial and plans in Questions']];
+      var lp=p.toLowerCase();for(var i=0;i<L.length;i++){if(L[i][0].test(lp)){var a=document.getElementById('dymA');a.href=L[i][1];a.textContent=L[i][2];document.getElementById('dym').hidden=false;break;}}})();
   </script>
 </body>
 </html>
