@@ -21,4 +21,19 @@
     <lastmod>2026-12-10</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://stockgrid.co.in/for/manufacturers/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgrid.co.in/for/wholesalers/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgrid.co.in/for/retailers/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
