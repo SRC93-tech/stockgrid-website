@@ -2,23 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://stockgrid.co.in/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <changefreq>daily</changefreq>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://stockgrid.co.in/privacy.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://stockgrid.co.in/terms.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://stockgrid.co.in/delete-account.html</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.5</priority>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>
