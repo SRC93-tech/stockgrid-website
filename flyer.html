@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StockGrid flyer (A4, printable)</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <style>
+    @page{size:A4;margin:0;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{background:#1F2937;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#0B0F17;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .bar{position:sticky;top:0;z-index:2;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px;background:#111827;}
+    .bar button,.bar a{padding:11px 18px;border-radius:12px;border:0;font:800 14px 'Plus Jakarta Sans',sans-serif;cursor:pointer;text-decoration:none;}
+    .bar button{background:#2DD4BF;color:#04211D;}.bar a{background:rgba(255,255,255,0.08);color:#E2E8F0;}
+    .sheet{width:210mm;height:297mm;margin:20px auto;background:#FFFDF8;position:relative;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 60px rgba(0,0,0,0.5);}
+    .top{background:#0B0F17;color:#F8FAFC;padding:16mm 16mm 12mm;}
+    .brand{display:flex;align-items:center;gap:10px;font:800 22px 'Outfit',sans-serif;}
+    .brand svg{width:34px;height:34px;transform:rotate(8deg);}
+    h1{font:800 50px/1.02 'Outfit',sans-serif;letter-spacing:-0.04em;margin:10mm 0 5mm;}
+    h1 span{color:#2DD4BF;}
+    .lead{font-size:16px;line-height:1.5;color:#CBD5E1;max-width:150mm;}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:5mm;padding:10mm 16mm 0;}
+    .f{padding:5mm;border-radius:4mm;background:#fff;border:1px solid #E7E2D6;border-left:2mm solid var(--c);}
+    .f b{display:block;font:800 17px 'Outfit',sans-serif;margin-bottom:1.5mm;}
+    .f p{font-size:12.5px;line-height:1.45;color:#475569;}
+    .foot{margin-top:auto;display:grid;grid-template-columns:48mm 1fr;gap:8mm;align-items:center;padding:10mm 16mm 14mm;}
+    .qr{padding:3mm;background:#fff;border:1px solid #E7E2D6;border-radius:4mm;}
+    .qr img{display:block;width:100%;height:auto;image-rendering:pixelated;}
+    .cta b{display:block;font:800 28px/1.1 'Outfit',sans-serif;letter-spacing:-0.02em;}
+    .cta p{font-size:14px;color:#475569;margin:2mm 0 4mm;line-height:1.5;}
+    .cta .url{display:inline-block;padding:2.5mm 5mm;border-radius:99px;background:#0B0F17;color:#fff;font:800 15px 'Outfit',sans-serif;}
+    .tear{display:flex;border-top:1.5px dashed #CBD5E1;}
+    .tear span{flex:1;padding:3mm 2mm;font:800 10px 'Outfit',sans-serif;text-align:center;border-right:1.5px dashed #CBD5E1;writing-mode:horizontal-tb;}
+    .tear span:last-child{border-right:0;}
+    @media screen and (max-width:820px){.sheet{transform-origin:top left;transform:scale(calc((100vw - 20px)/794px));margin:10px;height:297mm;}
+      .wrap{height:calc(297mm * ((100vw - 20px)/794px) + 20px);overflow:hidden;}}
+    @media print{body{background:#fff;}.bar{display:none;}.sheet{margin:0;box-shadow:none;}.wrap{height:auto!important;}.sheet{transform:none!important;}}
+  </style>
+</head>
+<body>
+  <div class="bar"><button type="button" onclick="window.print()">Print or save as PDF</button><a href="/">Back to the website</a></div>
+  <div class="wrap"><div class="sheet">
+    <div class="top">
+      <div class="brand"><svg viewBox="0 0 1024 1024" fill="none" aria-hidden="true"><rect x="302" y="404" width="420" height="72" rx="36" fill="#14B8A6"/><rect x="302" y="548" width="420" height="72" rx="36" fill="#FB7185"/><rect x="404" y="302" width="72" height="420" rx="36" fill="#4F46E5"/><rect x="548" y="302" width="72" height="420" rx="36" fill="#F59E0B"/></svg>StockGrid</div>
+      <h1>Stop typing &ldquo;Rate? Size?&rdquo;<br><span>Share it on the photo.</span></h1>
+      <p class="lead">The stock register and photo catalog app for garment manufacturers, wholesalers and retailers. Every design&rsquo;s photos, sizes, rate and live stock on your phone.</p>
+    </div>
+    <div class="grid">
+      <div class="f" style="--c:#F472B6"><b>Rate on every photo</b><p>Share designs on WhatsApp with the design number, sizes and rate already on the photo.</p></div>
+      <div class="f" style="--c:#2DD4BF"><b>Live stock by size and colour</b><p>Every sale and every new lot counted, on every phone in the shop.</p></div>
+      <div class="f" style="--c:#818CF8"><b>Barcode tags, scan to sell</b><p>Print price tags and sell by scanning them with the phone camera.</p></div>
+      <div class="f" style="--c:#FBBF24"><b>Fair orders into Bookings</b><p>Photograph a handwritten order slip. Pending pieces show what to make next.</p></div>
+      <div class="f" style="--c:#FB7185"><b>Staff never see your costs</b><p>Staff mode hides buy prices and stock value behind your Master PIN.</p></div>
+      <div class="f" style="--c:#60A5FA"><b>Encrypted Drive backup</b><p>Your records, encrypted on the phone and kept in your own Google Drive.</p></div>
+    </div>
+    <div class="foot">
+      <div class="qr"><img src="/assets/stockgrid_qr.png" width="200" height="200" alt="QR code to StockGrid on Google Play"></div>
+      <div class="cta"><b>Free for 14 days.</b><p>Scan the code with an Android phone, install StockGrid from Google Play and create your firm. Then pick a plan inside the app.</p><span class="url">stockgrid.co.in</span></div>
+    </div>
+    <div class="tear"><span>stockgrid.co.in</span><span>stockgrid.co.in</span><span>stockgrid.co.in</span><span>stockgrid.co.in</span><span>stockgrid.co.in</span><span>stockgrid.co.in</span></div>
+  </div></div>
+</body>
+</html>
