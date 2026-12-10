@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>StockGrid at the fair</title><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0F17">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#0B0F17;color:#F8FAFC;font-family:'Plus Jakarta Sans',system-ui,sans-serif;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:4vw;padding:5vh 5vw;background-image:radial-gradient(circle at 85% 10%,rgba(45,212,191,.18),transparent 45%),radial-gradient(circle at 10% 90%,rgba(79,70,229,.3),transparent 50%)}
+.brand{display:flex;align-items:center;gap:1.2vw;font:800 clamp(22px,3vw,44px) 'Outfit',sans-serif;margin-bottom:4vh}
+.brand svg{width:1.4em;height:1.4em;transform:rotate(8deg)}
+.slides{position:relative;min-height:46vh}
+.s{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.s.on{opacity:1;transform:none}
+.s b{display:block;font:800 clamp(14px,1.6vw,24px) 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-bottom:2vh}
+.s h1{font:800 clamp(40px,6.4vw,104px)/1 'Outfit',sans-serif;letter-spacing:-.04em;text-wrap:balance}
+.s p{margin-top:3vh;font-size:clamp(16px,1.9vw,30px);color:#94A3B8;max-width:30ch;line-height:1.4}
+.bar{display:flex;gap:8px;margin-top:4vh}.bar i{height:6px;width:28px;border-radius:9px;background:rgba(255,255,255,.18);transition:background .4s,width .4s}.bar i.on{width:60px;background:#2DD4BF}
+.qr{justify-self:center;text-align:center}
+.qr div{background:#fff;padding:2vw;border-radius:2.4vw;box-shadow:0 0 0 1.2vw rgba(255,255,255,.07),0 40px 80px rgba(0,0,0,.5)}
+.qr img{display:block;width:min(34vw,62vh);height:auto;image-rendering:pixelated}
+.qr p{margin-top:3vh;font:800 clamp(18px,2.2vw,36px) 'Outfit',sans-serif}
+.qr small{display:block;margin-top:1vh;font-size:clamp(13px,1.3vw,20px);color:#94A3B8;font-weight:600}
+.fs{position:fixed;right:16px;top:16px;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#CBD5E1;font:700 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+:fullscreen .fs{display:none}
+@media (orientation:portrait){body{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:5vh;text-align:center}.brand{justify-content:center}.slides{min-height:34vh}.s p{margin-left:auto;margin-right:auto}.bar{justify-content:center}.qr img{width:min(60vw,34vh)}}
+@media (prefers-reduced-motion:reduce){.s{transition:none}}
+</style></head><body>
+<button class="fs" id="fs" type="button">Full screen</button>
+<main>
+<div class="brand"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect x="302" y="404" width="420" height="72" rx="36" fill="#14B8A6"/><rect x="302" y="548" width="420" height="72" rx="36" fill="#FB7185"/><rect x="404" y="302" width="72" height="420" rx="36" fill="#4F46E5"/><rect x="548" y="302" width="72" height="420" rx="36" fill="#F59E0B"/></svg>StockGrid</div>
+<div class="slides" id="sl">
+<div class="s on" style="--c:#F472B6"><b>Share designs</b><h1>Stop typing &ldquo;Rate? Size?&rdquo;</h1><p>Design number, rate and sizes on every photo you send.</p></div>
+<div class="s" style="--c:#2DD4BF"><b>Live stock</b><h1>One stock. Every phone in the shop.</h1><p>Counter, godown and owner see the same numbers.</p></div>
+<div class="s" style="--c:#FBBF24"><b>Order slips</b><h1>Fair orders on paper? Take a photo.</h1><p>The slip becomes a booking you check and save.</p></div>
+<div class="s" style="--c:#818CF8"><b>Price tags</b><h1>Tags that print themselves.</h1><p>Barcode or QR tags, then sell by scanning.</p></div>
+<div class="s" style="--c:#FB7185"><b>Staff PIN</b><h1>Your staff sell. Your costs stay yours.</h1><p>Buy prices and stock value stay behind your Master PIN.</p></div>
+</div>
+<div class="bar" id="bar"></div>
+</main>
+<div class="qr"><div><img src="/assets/stockgrid_qr.png" width="200" height="200" alt="QR code to StockGrid on Google Play"></div><p>Scan. 14 days free.</p><small>Android 8.0 and up &middot; stockgrid.co.in</small></div>
+<script>
+(function(){var s=[].slice.call(document.querySelectorAll('.s')),bar=document.getElementById('bar'),i=0;s.forEach(function(){bar.appendChild(document.createElement('i'));});var bs=bar.children;
+function show(n){s[i].classList.remove('on');bs[i].classList.remove('on');i=n;s[i].classList.add('on');bs[i].classList.add('on');}show(0);
+setInterval(function(){show((i+1)%s.length);},6000);
+document.getElementById('fs').addEventListener('click',function(){var d=document.documentElement;(d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d);});
+if('wakeLock' in navigator){var lock=function(){navigator.wakeLock.request('screen').catch(function(){});};lock();document.addEventListener('visibilitychange',function(){if(!document.hidden)lock();});}})();
+</script>
+</body></html>
