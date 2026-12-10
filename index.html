@@ -1398,7 +1398,7 @@ e.animate([{transform:'translate('+dx+'px,'+dy+'px) scale('+sc+')',transformOrig
 mic.addEventListener('click',function(){if(busy)return;busy=true;line.classList.remove('on');demo.classList.add('live');mic.classList.add('live');said.textContent='Listening...';
 var w='\u201c5582 pink 24 pieces\u201d',i=0;setTimeout(function t(){said.textContent=w.slice(0,++i);if(i<w.length)setTimeout(t,55);else{demo.classList.remove('live');mic.classList.remove('live');setTimeout(function(){line.classList.add('on');busy=false;},250);}},700);});
 var ph=document.getElementById('vxPh'),to=document.getElementById('vxTo');
-document.querySelectorAll('.vx-name').forEach(function(b){b.addEventListener('click',function(){to.textContent='to '+b.dataset.n;ph.classList.add('on');if(navigator.vibrate)try{navigator.vibrate([200,100,200]);}catch(e){}});});
+document.querySelectorAll('.vx-name').forEach(function(b){b.addEventListener('click',function(){to.textContent='to '+b.dataset.n;ph.classList.add('on');if(navigator.vibrate&&(!navigator.userActivation||navigator.userActivation.hasBeenActive))try{navigator.vibrate([200,100,200]);}catch(e){}});});
 document.getElementById('vxSeen').addEventListener('click',function(){ph.classList.remove('on');});})();
 </script>
 <script>
@@ -1563,5 +1563,9 @@ function close(){if(!fig.classList.contains('theater'))return;fig.classList.remo
 btn.addEventListener('click',function(){setTimeout(open,0);});
 document.getElementById('thX').addEventListener('click',function(e){e.stopPropagation();close();});bk.addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});v.addEventListener('ended',function(){setTimeout(close,1200);});})();
+</script>
+<script>
+(function(){var btn=document.querySelector('.hero-watch'),fig=document.querySelector('.hero-film');if(!btn||!fig)return;var v=fig.querySelector('video'),narrow=matchMedia('(max-width: 1024px)');
+btn.addEventListener('click',function(){if(!narrow.matches)return;var fs=v.requestFullscreen||v.webkitRequestFullscreen||v.webkitEnterFullscreen;if(!fs)return;try{var p=fs.call(v);if(p&&p.catch)p.catch(function(){});}catch(e){}});})();
 </script>
 </body></html>
