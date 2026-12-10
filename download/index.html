@@ -1,375 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="shortcut icon" href="/favicon.ico">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta http-equiv="refresh" content="1;url=https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN">
-  <title>Download StockGrid for Android</title><meta property="og:type" content="website"><meta property="og:site_name" content="StockGrid"><meta property="og:url" content="https://stockgrid.co.in/download/"><meta property="og:title" content="Get StockGrid on Google Play"><meta property="og:description" content="Photo catalog and stock register for garment businesses. 14-day free trial."><meta property="og:image" content="https://stockgrid.co.in/assets/og/stockgrid-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Get StockGrid on Google Play - the multi-device inventory app for garments & apparel businesses.">
-  <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/fonts/fonts.css">
-  <style>
-    :root {
-      --bg-dark: #0B0F17;
-      --bg-card: rgba(15, 23, 42, 0.85);
-      --border-glass: rgba(255, 255, 255, 0.10);
-      --text-main: #F8FAFC;
-      --text-muted: #94A3B8;
-      --c-teal: #2DD4BF;
-      --c-indigo: #6366F1;
-      --c-emerald: #4ADE80;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: var(--bg-dark);
-      background-image:
-        radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.18) 0%, transparent 50%),
-        radial-gradient(circle at 85% 30%, rgba(45, 212, 191, 0.12) 0%, transparent 45%),
-        radial-gradient(circle at 15% 70%, rgba(192, 132, 252, 0.10) 0%, transparent 50%);
-      color: var(--text-main);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 24px 16px;
-    }
-
-    .download-container {
-      width: 100%;
-      max-width: 540px;
-    }
-
-    .brand-header {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin-bottom: 24px;
-      text-decoration: none;
-    }
-    .brand-logo {
-      width: 36px;
-      height: 36px;
-    }
-    .brand-name {
-      font-family: 'Outfit', sans-serif;
-      font-size: 24px;
-      font-weight: 800;
-      color: #FFFFFF;
-      letter-spacing: -0.5px;
-    }
-
-    .download-card {
-      background: var(--bg-card);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      border: 1px solid var(--border-glass);
-      border-radius: 24px;
-      padding: 36px 28px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(45, 212, 191, 0.12);
-      border: 1px solid rgba(45, 212, 191, 0.30);
-      color: var(--c-teal);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--c-teal);
-      box-shadow: 0 0 8px var(--c-teal);
-      animation: pulse 2s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-    }
-
-    h1 {
-      font-family: 'Outfit', sans-serif;
-      font-size: 26px;
-      font-weight: 800;
-      line-height: 1.25;
-      margin-bottom: 12px;
-      color: #FFFFFF;
-    }
-
-    p.subtitle {
-      font-size: 14.5px;
-      color: var(--text-muted);
-      line-height: 1.6;
-      margin-bottom: 28px;
-    }
-
-    .btn-download-primary {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      width: 100%;
-      padding: 16px 24px;
-      background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
-      color: #FFFFFF;
-      font-size: 16px;
-      font-weight: 700;
-      text-decoration: none;
-      border-radius: 14px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      box-shadow: 0 10px 30px rgba(79, 70, 229, 0.45);
-      transition: transform 0.2s, box-shadow 0.2s;
-      margin-bottom: 14px;
-    }
-    .btn-download-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 36px rgba(79, 70, 229, 0.6);
-    }
-
-    .btn-download-mirror {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      padding: 12px 20px;
-      background: rgba(255, 255, 255, 0.05);
-      color: #CBD5E1;
-      font-size: 13.5px;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: background 0.2s, color 0.2s;
-      margin-bottom: 24px;
-    }
-    .btn-download-mirror:hover {
-      background: rgba(255, 255, 255, 0.1);
-      color: #FFFFFF;
-    }
-
-    .meta-strip {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      font-size: 12px;
-      color: #64748B;
-      margin-bottom: 28px;
-    }
-    .meta-strip span {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .install-steps {
-      background: rgba(11, 15, 23, 0.6);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 18px;
-      padding: 20px 18px;
-      text-align: left;
-      margin-bottom: 24px;
-    }
-    .install-steps-title {
-      font-size: 13px;
-      font-weight: 700;
-      color: #E2E8F0;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .step-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-    .step-row:last-child {
-      margin-bottom: 0;
-    }
-    .step-badge {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: rgba(99, 102, 241, 0.2);
-      color: #A5B4FC;
-      border: 1px solid rgba(99, 102, 241, 0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 11px;
-      font-weight: 800;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-    .step-text {
-      font-size: 13px;
-      color: #CBD5E1;
-      line-height: 1.45;
-    }
-    .step-text strong {
-      color: #FFFFFF;
-    }
-
-    .trust-badges {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 20px;
-      padding-top: 18px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      font-size: 11.5px;
-      color: #94A3B8;
-    }
-    .trust-badge-item {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .back-home {
-      display: inline-block;
-      margin-top: 20px;
-      color: #94A3B8;
-      font-size: 13.5px;
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .back-home:hover {
-      color: #FFFFFF;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Get StockGrid on Google Play</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Get StockGrid on Google Play: photo catalog and stock register for garment businesses. 14-day free trial.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StockGrid"><meta property="og:url" content="https://stockgrid.co.in/download/"><meta property="og:title" content="Get StockGrid on Google Play"><meta property="og:description" content="Photo catalog and stock register for garment businesses. 14-day free trial."><meta property="og:image" content="https://stockgrid.co.in/assets/og/stockgrid-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<script>
+(function(){var PLAY="https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN";
+var isPhone=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+window.__sgPlay=PLAY;window.__sgPhone=isPhone;
+if(/Android/i.test(navigator.userAgent)){setTimeout(function(){location.href=PLAY;},900);}})();
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:#0B0F17;background-image:radial-gradient(circle at 85% 10%,rgba(45,212,191,.22),transparent 45%),radial-gradient(circle at 10% 90%,rgba(79,70,229,.3),transparent 50%);color:#F8FAFC;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
+.card{width:100%;max-width:880px;display:grid;grid-template-columns:1fr 260px;gap:44px;align-items:center;padding:48px;border-radius:32px;background:linear-gradient(135deg,#312E81 0%,#1E1B4B 55%,#0F172A 100%);border:1px solid rgba(165,180,252,.25);box-shadow:0 40px 90px -30px rgba(79,70,229,.6)}
+.brand{display:flex;align-items:center;gap:12px;font:800 24px 'Outfit',sans-serif;color:#fff;text-decoration:none}
+.brand svg{width:38px;height:38px;transform:rotate(8deg)}
+h1{font:800 46px/1.02 'Outfit',sans-serif;letter-spacing:-.03em;margin:26px 0 14px}
+h1 span{background:linear-gradient(135deg,#5EEAD4,#F9A8D4);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lead{font-size:16px;color:#C7D2FE;line-height:1.55;margin-bottom:24px}
+.status{display:none;align-items:center;gap:10px;font-size:14px;color:#5EEAD4;font-weight:700;margin-bottom:18px}
+.status i{width:16px;height:16px;border-radius:50%;border:2px solid rgba(94,234,212,.3);border-top-color:#5EEAD4;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.android .status{display:flex}
+.play{display:inline-flex;align-items:center;gap:12px;padding:12px 26px 12px 20px;border-radius:16px;background:#000;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.45);min-height:56px}
+.play span{display:flex;flex-direction:column;font:700 22px/1.05 'Outfit',sans-serif}
+.play small{font:600 11px 'Plus Jakarta Sans',sans-serif;letter-spacing:.5px;text-transform:uppercase;opacity:.8}
+ol{list-style:none;margin:26px 0 0;display:grid;gap:10px}
+ol li{display:flex;align-items:center;gap:12px;font-size:15px;color:#E2E8F0;font-weight:600}
+ol b{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#fff;color:#312E81;font:800 13px 'Outfit',sans-serif}
+.qr{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-size:13.5px;color:#C7D2FE}
+.qr a{display:block;padding:16px;border-radius:22px;background:#fff;box-shadow:0 0 0 8px rgba(255,255,255,.08),0 24px 50px rgba(0,0,0,.5);transform:rotate(-3deg)}
+.qr img{display:block;width:200px;height:200px}
+.foot{margin-top:28px;font-size:13px;color:#94A3B8}
+.foot a{color:#A5B4FC}
+.phone .qr{display:none}
+.phone .card{grid-template-columns:1fr}
+@media (max-width:760px){.card{grid-template-columns:1fr;padding:32px 22px;border-radius:24px}.qr{display:none}h1{font-size:36px}.play{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.status i{animation:none}}
+</style>
 </head>
 <body>
-
-  <div class="download-container">
-    <a href="../" class="brand-header">
-      <svg class="brand-logo" viewBox="0 0 1024 1024" fill="none">
-        <rect x="302" y="404" width="420" height="72" rx="36" fill="#14B8A6"/>
-        <rect x="302" y="548" width="420" height="72" rx="36" fill="#FB7185"/>
-        <rect x="404" y="302" width="72" height="420" rx="36" fill="#4F46E5"/>
-        <rect x="548" y="302" width="72" height="420" rx="36" fill="#F59E0B"/>
-        <rect x="404" y="404" width="72" height="72" fill="#14B8A6"/>
-        <rect x="548" y="548" width="72" height="72" fill="#FB7185"/>
-      </svg>
-      <span class="brand-name">StockGrid</span>
-    </a>
-
-    <div class="download-card">
-      <div class="status-badge">
-        <span class="pulse-dot"></span>
-        <span id="status-text">Redirecting to Google Play...</span>
-      </div>
-
-      <h1>StockGrid on Google Play</h1>
-      <p class="subtitle">Official release for warehouse smartphones, handheld scanners, and store tablets.</p>
-
-      <a id="download-btn" href="https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN" class="btn-download-primary">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <polygon points="5 3 19 12 5 21 5 3"></polygon>
-        </svg>
-        <span>Get it on Google Play</span>
-      </a>
-
-      
-
-      <div class="meta-strip"><span>Google Play Verified</span><span>&bull;</span><span>Android 8.0+ Ready</span><span>&bull;</span><span>Official App Store Release</span></div>
-
-      <div class="install-steps">
-        <div class="install-steps-title">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <polyline points="12 6 12 12 14 14"></polyline>
-          </svg>
-          Google Play Direct Redirect
-        </div>
-        <div class="step-row">
-          <div class="step-badge">1</div>
-          <div class="step-text">If not redirected automatically, tap the <strong>Get it on Google Play</strong> button above.</div>
-        </div>
-        <div class="step-row">
-          <div class="step-badge">2</div>
-          <div class="step-text">On Google Play Store, tap <strong>Install</strong> to install the latest official release.</div>
-        </div>
-        <div class="step-row">
-          <div class="step-badge">3</div>
-          <div class="step-text">Open StockGrid, create your firm and add your staff.</div>
-        </div>
-      </div>
-
-
-      <div class="trust-badges">
-        <div class="trust-badge-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4ADE80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            <polyline points="9 12 11 14 15 10"></polyline>
-          </svg>
-          <span>Play Protect Clean</span>
-        </div>
-        <div class="trust-badge-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C084FC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-          </svg>
-          <span>Firm Data Isolated</span>
-        </div>
-        <div class="trust-badge-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#818CF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-          </svg>
-          <span>Master PIN Protected</span>
-        </div>
-      </div>
-    </div>
-
-    <div style="text-align: center;">
-      <a href="../" class="back-home">&larr; Return to StockGrid Homepage</a>
-    </div>
-  </div>
-
-  <script>
-    // Redirect to Google Play Store after brief 600ms buffer
-    setTimeout(function() {
-      window.location.href = "https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN";
-      var statusEl = document.getElementById('status-text');
-      if (statusEl) statusEl.textContent = 'Opening Google Play Store...';
-    }, 600);
-  </script>
-
+<script>document.body.className=(window.__sgPhone?'phone':'')+(/Android/i.test(navigator.userAgent)?' android':'');</script>
+<main class="card">
+<div>
+<a class="brand" href="/"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect x="302" y="404" width="420" height="72" rx="36" fill="#14B8A6"/><rect x="302" y="548" width="420" height="72" rx="36" fill="#FB7185"/><rect x="404" y="302" width="72" height="420" rx="36" fill="#4F46E5"/><rect x="548" y="302" width="72" height="420" rx="36" fill="#F59E0B"/><rect x="404" y="404" width="72" height="72" fill="#14B8A6"/><rect x="548" y="548" width="72" height="72" fill="#FB7185"/></svg>StockGrid</a>
+<h1>Get StockGrid.<br><span>14 days free.</span></h1>
+<p class="lead">The photo catalog and stock register for garment businesses. Full app for 14 days, then pick a plan inside the app, billed through Google Play.</p>
+<p class="status" id="status-text"><i></i>Opening Google Play&hellip;</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.8 2.2c1 .6 1 1.6 0 2.2z"/><path fill="#EA4335" d="M13.4 12 3.6 21.8c.3.2.8.2 1.3-.1l11.8-6.4z"/><path fill="#4285F4" d="M3.6 2.2c.3-.2.8-.2 1.3.1l11.8 6.4L13.4 12z"/></svg><span><small>Get it on</small>Google Play</span></a>
+<ol><li><b>1</b>Tap Install on Google Play</li><li><b>2</b>Open StockGrid and create your firm</li><li><b>3</b>Add a design and share its photo</li></ol>
+<p class="foot">Android 8.0 and up &middot; <a href="/">See what StockGrid does</a></p>
+</div>
+<div class="qr"><a href="https://play.google.com/store/apps/details?id=com.stockgrid.android&hl=en_IN" rel="noopener"><img src="/assets/stockgrid_qr.png" width="200" height="200" alt="QR code to open StockGrid on Google Play"></a><span>On a computer? Scan this<br>with your Android phone camera.</span></div>
+</main>
 </body>
 </html>
