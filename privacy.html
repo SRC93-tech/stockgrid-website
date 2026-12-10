@@ -398,7 +398,16 @@
       .badge-pill { font-size: 11.5px; padding: 4px 10px; }
       .policy-content p, .policy-content li { font-size: 14px; line-height: 1.55; }
     }
-  </style>
+  .pw{margin:8px 0 40px;padding:28px;border-radius:24px;background:linear-gradient(135deg,rgba(79,70,229,0.16),rgba(20,184,166,0.10));border:1px solid rgba(129,140,248,0.3);}
+.pw h2{font-family:'Outfit',sans-serif;font-size:28px;font-weight:800;color:#F8FAFC;margin:0;}
+.pw-sub{font-size:14px;color:#94A3B8;margin:4px 0 18px;}
+.pw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;}
+.pw-i{display:block;padding:16px 18px;border-radius:16px;background:rgba(11,15,23,0.6);border:1px solid rgba(255,255,255,0.08);text-decoration:none;transition:border-color .2s,transform .2s;}
+.pw-i:hover{border-color:rgba(45,212,191,0.5);transform:translateY(-2px);}
+.pw-i b{display:block;font-family:'Outfit',sans-serif;font-size:17px;color:#F8FAFC;margin-bottom:4px;}
+.pw-i span{display:block;font-size:13.5px;color:#94A3B8;line-height:1.5;}
+@media (max-width:640px){.pw{padding:20px 14px;border-radius:18px;}.pw h2{font-size:24px;}.pw-grid{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
 
@@ -434,6 +443,8 @@
         Last Updated: October 2026 • Official Privacy Policy for StockGrid Android
       </div>
     </div>
+
+    <section class="pw" aria-labelledby="pwTitle"><h2 id="pwTitle">In plain words</h2><p class="pw-sub">The short version. Tap any card for the full detail below.</p><div class="pw-grid"><a class="pw-i" href="#third-parties"><b>We never sell your data.</b><span>No selling, renting or trading your stock, customer or sales data. Ever.</span></a><a class="pw-i" href="#data-collection"><b>Your firm is walled off.</b><span>Database rules keep every firm&rsquo;s records separate. Nobody else can see your stock.</span></a><a class="pw-i" href="#data-security"><b>Encrypted on the way and at rest.</b><span>TLS when data moves between phones and server, AES-256 where it is stored.</span></a><a class="pw-i" href="#staff-privacy"><b>Staff don&rsquo;t see your costs.</b><span>Staff mode hides buy prices and stock value. The Master PIN is never sent as plain text.</span></a><a class="pw-i" href="#data-collection"><b>Photo and tag reading stays on the phone.</b><span>Colour names, look-alike checks and tag text are worked out on your phone, not uploaded.</span></a><a class="pw-i" href="#third-parties"><b>Backups go to your own Google Drive.</b><span>Drive backups are an encrypted archive in your account. We never see your Google password.</span></a><a class="pw-i" href="#user-rights"><b>Lost a phone? Remove it.</b><span>Take any phone off your device list, and ask us to delete your firm&rsquo;s data any time.</span></a></div></section>
 
     <!-- Mobile Quick-Jump Nav Bar (Swipeable Pills) -->
     <nav class="mobile-quick-nav" aria-label="Quick jump sections">
