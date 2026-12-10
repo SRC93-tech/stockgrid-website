@@ -3,7 +3,8 @@ Fonts used by stockgrid.co.in, hosted here instead of on Google Fonts.
 Outfit                - The Outfit Project Authors            - https://github.com/Outfitio/Outfit-Fonts
 Plus Jakarta Sans     - The Plus Jakarta Sans Project Authors - https://github.com/tokotype/PlusJakartaSans
 JetBrains Mono        - The JetBrains Mono Project Authors    - https://github.com/JetBrains/JetBrainsMono
+Kalam (700)           - Indian Type Foundry                   - https://github.com/itfoundry/kalam
 
-All three are licensed under the SIL Open Font License, Version 1.1
+All four are licensed under the SIL Open Font License, Version 1.1
 (https://openfontlicense.org), which allows using and serving them from this site.
 The .woff2 files are the Latin-subset files published by Google Fonts (fonts.gstatic.com), unmodified.
