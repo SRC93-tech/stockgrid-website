@@ -440,11 +440,11 @@
       </div>
       <h1 class="policy-title">Privacy Policy</h1>
       <div class="policy-meta">
-        Last Updated: October 2026 • Official Privacy Policy for StockGrid Android
+        Last Updated: December 2026 • Official Privacy Policy for StockGrid Android
       </div>
     </div>
 
-    <section class="pw" aria-labelledby="pwTitle"><h2 id="pwTitle">In plain words</h2><p class="pw-sub">The short version. Tap any card for the full detail below.</p><div class="pw-grid"><a class="pw-i" href="#third-parties"><b>We never sell your data.</b><span>No selling, renting or trading your stock, customer or sales data. Ever.</span></a><a class="pw-i" href="#data-collection"><b>Your firm is walled off.</b><span>Database rules keep every firm&rsquo;s records separate. Nobody else can see your stock.</span></a><a class="pw-i" href="#data-security"><b>Encrypted on the way and at rest.</b><span>TLS when data moves between phones and server, AES-256 where it is stored.</span></a><a class="pw-i" href="#staff-privacy"><b>Staff don&rsquo;t see your costs.</b><span>Staff mode hides buy prices and stock value. The Master PIN is never sent as plain text.</span></a><a class="pw-i" href="#data-collection"><b>Photo and tag reading stays on the phone.</b><span>Colour names, look-alike checks and tag text are worked out on your phone, not uploaded.</span></a><a class="pw-i" href="#third-parties"><b>Backups go to your own Google Drive.</b><span>Drive backups are an encrypted archive in your account. We never see your Google password.</span></a><a class="pw-i" href="#user-rights"><b>Lost a phone? Remove it.</b><span>Take any phone off your device list, and ask us to delete your firm&rsquo;s data any time.</span></a></div></section>
+    <section class="pw" aria-labelledby="pwTitle"><h2 id="pwTitle">In plain words</h2><p class="pw-sub">The short version. Tap any card for the full detail below.</p><div class="pw-grid"><a class="pw-i" href="#third-parties"><b>We never sell your data.</b><span>No selling, renting or trading your stock, customer or sales data. Ever.</span></a><a class="pw-i" href="#data-collection"><b>Your firm is walled off.</b><span>Database rules keep every firm&rsquo;s records separate. Nobody else can see your stock.</span></a><a class="pw-i" href="#data-security"><b>Encrypted on the way and at rest.</b><span>TLS when data moves between phones and server, AES-256 where it is stored.</span></a><a class="pw-i" href="#staff-privacy"><b>Staff don&rsquo;t see your costs.</b><span>Staff mode hides buy prices and stock value. The Master PIN is never sent as plain text.</span></a><a class="pw-i" href="#data-collection"><b>Photo and tag reading stays on the phone.</b><span>Colour names, look-alike checks and tag text are worked out on your phone, not uploaded.</span></a><a class="pw-i" href="#third-parties"><b>Backups go to your own Google Drive.</b><span>Drive backups are an encrypted archive in your account. We never see your Google password.</span></a><a class="pw-i" href="#user-rights"><b>Lost a phone? Remove it.</b><span>Take any phone off your device list, and delete your whole business from the app whenever you like.</span></a></div></section>
 
     <!-- Mobile Quick-Jump Nav Bar (Swipeable Pills) -->
     <nav class="mobile-quick-nav" aria-label="Quick jump sections">
@@ -499,6 +499,7 @@
             <li><strong>Product Photos:</strong> Article reference images captured or uploaded by your team, stored in isolated, encrypted cloud storage buckets.</li>
             <li><strong>Photo Fingerprints:</strong> For the duplicate-photo warning, your phone works out a short number (a 64-bit &ldquo;fingerprint&rdquo;) from each colour photo and stores only that number with the colour record; to find look-alikes it sends that number (never the photo) to your firm&rsquo;s own database. The fingerprint cannot be turned back into the photo.</li>
             <li><strong>Device Registry Identifiers:</strong> Device hardware model, operating system version, and unique installation tokens used to enforce multi-device authorization and allow remote device revocation.</li>
+            <li><strong>Crash and Speed Reports (on by default):</strong> The app sends us technical reports when something fails (the error message and technical trace) and how fast it runs (timings of screens and server calls, and the type of network). Each report carries your firm&rsquo;s and login&rsquo;s internal IDs, the app version, and phone platform. They are meant to contain no stock, price or customer records. We use them only to fix faults and improve speed, and they are removed after about 90 days. To turn them off on a phone, open <em>Settings &gt; Privacy and data</em> and switch off <em>Send crash reports</em>.</li>
             <li><strong>Staff Call Push Tokens (Business plan):</strong> When a manager or staff member signs in, their phone&rsquo;s Firebase Cloud Messaging push token is stored with their account in your firm&rsquo;s own database, so the owner or a manager can ring them. The token is removed when they sign out.</li>
           </ul>
 
@@ -592,7 +593,7 @@
             StockGrid includes role-based access control to protect sensitive financial metrics within your warehouse:
           </p>
           <p>
-            When operating in <strong>Staff Mode</strong>, sensitive metrics such as wholesale buy prices and total warehouse inventory valuations are obscured. Full access requires entering the firm's 4-digit Master PIN, which is verified securely and never transmitted in plaintext.
+            When operating in <strong>Staff Mode</strong>, sensitive metrics such as wholesale buy prices and total warehouse inventory valuations are obscured. Full access requires entering the firm's 6-digit Master PIN, which is verified securely and never transmitted in plaintext.
           </p>
         </section>
 
@@ -601,6 +602,15 @@
           <p>
             <strong>We do not sell, rent, monetize, or trade your inventory, customer, or transaction data with any third-party advertisers or data brokers under any circumstances.</strong>
           </p>
+          <p>We use these service providers to run StockGrid. They process data only to provide their service:</p>
+          <ul>
+            <li><strong>Supabase:</strong> our database, sign-in, photo storage and server functions. Data is hosted in Seoul, South Korea.</li>
+            <li><strong>Resend:</strong> sends service emails, such as your Master PIN backup codes, security alerts and error alerts to our team. We send no marketing email through it.</li>
+            <li><strong>Google Sign-In (optional):</strong> if you sign up or sign in with Google, we receive your email address and basic profile details from Google to create and open your account.</li>
+            <li><strong>Google Play:</strong> handles payment for any plan you buy through it. We receive the purchase reference, plan and renewal status, never your card or bank details.</li>
+            <li><strong>Google Firebase Cloud Messaging, Google Drive and your phone&rsquo;s speech service:</strong> described below.</li>
+          </ul>
+
           <div class="highlight-card security">
             <h4>Optional Voice Entry (Phone&rsquo;s Speech Service)</h4>
             <p>If you choose to use voice entry, speech recognition is performed by the speech service built into your Android phone (usually Google&rsquo;s), not by StockGrid. StockGrid receives the recognised text only. See the Microphone Permission above.</p>
@@ -623,7 +633,8 @@
           <ul>
             <li><strong>Device Reset:</strong> You can instantly revoke and erase cached credentials from any device using the in-app <em>"Sign Out & Reset This Device"</em> feature.</li>
             <li><strong>Remote De-Authorization:</strong> Administrators can remove lost or decommissioned employee phones from the <em>Device Management</em> console.</li>
-            <li><strong>Permanent Account Deletion:</strong> You may request complete, permanent deletion of your firm's database records and uploaded media at any time by contacting our support team.</li>
+            <li><strong>Permanent Account Deletion:</strong> The business owner can delete the business and every login in the app (<em>Settings &gt; Privacy and data &gt; Delete Firm &amp; Account</em>), or by emailing <a href="mailto:src93.appsupport@gmail.com" style="color: var(--c-teal); text-decoration: none; font-weight: 600;">src93.appsupport@gmail.com</a> from the sign-in email. Deletion happens 7 days later, and the owner can cancel during those days.</li>
+            <li><strong>What Is Kept After Deletion:</strong> A one-way fingerprint (SHA-256 hash) of the owner&rsquo;s email, the business&rsquo;s internal ID and the request and deletion dates, only to stop repeat free trials. Full details are on our <a href="/delete-account.html" style="color: var(--c-teal); text-decoration: none; font-weight: 600;">account deletion page</a>.</li>
           </ul>
         </section>
 
