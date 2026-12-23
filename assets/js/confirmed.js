@@ -1,5 +1,5 @@
 const SUPABASE_URL = 'https://ihfuagjmkdjehndmrqnl.supabase.co';
-const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImloZnVhZ2pta2RqZWhuZG1ycW5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUwNzM2NTYsImV4cCI6MjEwMDY0OTY1Nn0.-x75iKONO1iBrBqc0SzJh0EvpY1Rtzqs5uWAJRco-tE';
+const SUPABASE_ANON_KEY = 'sb_publishable_NoVvBZ3GS4LxmCwDmoAYNg_vj4xNs7k';
 
 function getParam(name) {
   const fromHash = new URLSearchParams(window.location.hash.substring(1)).get(name);
