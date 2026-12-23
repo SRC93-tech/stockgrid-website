@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
@@ -408,36 +409,6 @@
     </div>
   </div>
 
-  <script>
-    // Name the business if the link carries it (#b=...), shown with textContent
-    // only, never as HTML. "Open in StockGrid" is an Android intent link that
-    // hands the same details to the app on this phone (it cannot carry a #
-    // part, so they go after ?; the app reads either). Nothing is sent to any
-    // server; without the app, Android goes to the Play Store instead.
-    (function () {
-      try {
-        var params = new URLSearchParams(window.location.hash.substring(1));
-        var business = (params.get('b') || '').trim().slice(0, 80);
-        if (business) {
-          document.getElementById('pageTitle').textContent = 'Join ' + business + ' on StockGrid';
-          document.title = 'Join ' + business + ' — StockGrid';
-        }
-        var email = (params.get('e') || '').trim();
-        if (email && /Android/i.test(navigator.userAgent)) {
-          var forward = new URLSearchParams();
-          ['e', 'b', 'n'].forEach(function (key) {
-            var value = params.get(key);
-            if (value) forward.set(key, value);
-          });
-          var store = 'https://play.google.com/store/apps/details?id=com.stockgrid.android';
-          var open = document.getElementById('openApp');
-          open.href = 'intent://stockgrid.co.in/join.html?' + forward.toString() +
-            '#Intent;scheme=https;package=com.stockgrid.android;S.browser_fallback_url=' +
-            encodeURIComponent(store) + ';end';
-          open.style.display = '';
-        }
-      } catch (e) { /* keep the plain page */ }
-    })();
-  </script>
+  <script src="/assets/js/join.js?v=1"></script>
 </body>
 </html>
