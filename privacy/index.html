@@ -12,6 +12,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Privacy Policy — StockGrid</title>
+  <meta name="description" content="What StockGrid collects, where it is kept, who can see it, and how to download or delete your data. Your firm&rsquo;s data is never sold.">
   <link rel="canonical" href="https://stockgrid.co.in/privacy.html">
   <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,7 +24,7 @@
       --border-glass: rgba(255, 255, 255, 0.08);
       --text-main: #F8FAFC;
       --text-muted: #94A3B8;
-      --text-sub: #64748B;
+      --text-sub: #94A3B8;
       --c-teal: #14B8A6;
       --c-pink: #FB7185;
       --c-indigo: #4F46E5;
@@ -261,7 +262,7 @@
       gap: 14px;
       margin-bottom: 10px;
     }
-    .permission-header h4 {
+    .permission-header h3 {
       font-size: 16px;
       font-weight: 700;
       color: #FFFFFF;
@@ -293,7 +294,7 @@
     .icon-cyan    { background: rgba(6, 182, 212, 0.15); color: #38BDF8; border: 1px solid rgba(6, 182, 212, 0.3); }
     .icon-rose    { background: rgba(244, 63, 94, 0.15); color: #FB7185; border: 1px solid rgba(244, 63, 94, 0.3); }
     .icon-purple  { background: rgba(168, 85, 247, 0.15); color: #C084FC; border: 1px solid rgba(168, 85, 247, 0.3); }
-    .highlight-card h4 {
+    .highlight-card h3 {
       font-size: 16px;
       font-weight: 700;
       color: #FFFFFF;
@@ -504,12 +505,12 @@
           </ul>
 
           <div class="highlight-card security">
-            <h4>Photo Suggestions Are Worked Out On Your Phone</h4>
+            <h3>Photo Suggestions Are Worked Out On Your Phone</h3>
             <p>The duplicate-photo warning, the suggested colour name and the suggested design number from a printed tag are all calculated on your phone. Tag text is read by Google ML Kit text recognition, which is bundled inside the app and runs on the device, so the photo and the text it reads are not sent anywhere. Colour names you choose are remembered on your phone only, to improve later suggestions, and are cleared when you sign out. The &ldquo;Check old photos&rdquo; setting (Admin and Manager; Wi-Fi only unless you allow mobile data) downloads small thumbnails of your own photos to your phone to work out their fingerprints, then saves only the fingerprint number. You can switch it off in Settings &gt; Preferences.</p>
           </div>
 
           <div class="highlight-card security">
-            <h4>Isolated Tenant Storage</h4>
+            <h3>Isolated Tenant Storage</h3>
             <p>Every firm's database records are strictly segmented using PostgreSQL Row Level Security (RLS). No other firm or external organization can view or access your inventory items.</p>
           </div>
         </section>
@@ -526,7 +527,7 @@
                   <circle cx="12" cy="13" r="4"></circle>
                 </svg>
               </div>
-              <h4>Camera Permission</h4>
+              <h3>Camera Permission</h3>
             </div>
             <p>Used exclusively when you activate the live Barcode/QR Scanner or capture a photo for an inventory item. We never access the camera in the background or store continuous camera feeds.</p>
           </div>
@@ -541,7 +542,7 @@
                   <line x1="8" y1="23" x2="16" y2="23"></line>
                 </svg>
               </div>
-              <h4>Microphone Permission (Optional)</h4>
+              <h3>Microphone Permission (Optional)</h3>
             </div>
             <p>Used only when you tap the voice button on Update Stock (Business plan) to speak stock lines such as &ldquo;5582 pink 24 pieces&rdquo;. Your speech is turned into text by your phone&rsquo;s own speech recognition service (on most Android phones this is Google&rsquo;s), which may send the audio to Google to be processed under Google&rsquo;s privacy policy. StockGrid does not record, store or upload your voice, and never listens in the background. It receives only the resulting text, which is used to prepare stock lines that you review before anything is added. If you deny the permission or do not use the voice button, the rest of the app works as before.</p>
           </div>
@@ -555,7 +556,7 @@
                   <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
                 </svg>
               </div>
-              <h4>Secure Storage & App Preferences</h4>
+              <h3>Secure Storage & App Preferences</h3>
             </div>
             <p>Used to securely store authenticated session tokens in platform hardware keychains (via Flutter Secure Storage / Android Keystore) and manage user interface preferences.</p>
           </div>
@@ -569,7 +570,7 @@
                   <circle cx="18" cy="4" r="3" fill="#FB7185"></circle>
                 </svg>
               </div>
-              <h4>Push Notifications (Optional)</h4>
+              <h3>Push Notifications (Optional)</h3>
             </div>
             <p>Used to deliver inventory alerts (such as restock shortage thresholds) and device authorization verification notices, and staff calls: when the owner or a manager rings a staff member (Business plan), that phone shows a full-screen &ldquo;Call from (name)&rdquo; alert, which can appear over the lock screen until they tap I&rsquo;ve seen this.</p>
           </div>
@@ -612,17 +613,17 @@
           </ul>
 
           <div class="highlight-card security">
-            <h4>Optional Voice Entry (Phone&rsquo;s Speech Service)</h4>
+            <h3>Optional Voice Entry (Phone&rsquo;s Speech Service)</h3>
             <p>If you choose to use voice entry, speech recognition is performed by the speech service built into your Android phone (usually Google&rsquo;s), not by StockGrid. StockGrid receives the recognised text only. See the Microphone Permission above.</p>
           </div>
 
           <div class="highlight-card security">
-            <h4>Staff Calls (Google Firebase Cloud Messaging)</h4>
+            <h3>Staff Calls (Google Firebase Cloud Messaging)</h3>
             <p>Staff calls are delivered by Google Firebase Cloud Messaging, under Google&rsquo;s privacy policy. Firebase receives only the phone&rsquo;s push token, the call number and the caller&rsquo;s name; nothing about your stock, prices or customers. The token is deleted from our database when the person signs out, or when Firebase reports it is no longer valid.</p>
           </div>
 
           <div class="highlight-card security">
-            <h4>Optional Google Drive Cloud Backups</h4>
+            <h3>Optional Google Drive Cloud Backups</h3>
             <p>When the administrator initiates a manual or scheduled Google Drive backup, an encrypted archive of your inventory catalog and audit history is uploaded directly to your own authorized Google Drive account via official Google OAuth APIs. StockGrid does not access, monetize, or store your Google account credentials.</p>
           </div>
         </section>
@@ -642,7 +643,7 @@
           <h2><span class="section-num">8</span> Contact Us</h2>
           <p>If you have any questions, data requests, or security inquiries regarding this Privacy Policy, please reach out to us:</p>
           <div class="highlight-card">
-            <h4>StockGrid Data Protection Office</h4>
+            <h3>StockGrid Data Protection Office</h3>
             <p><strong>Email:</strong> <a href="mailto:src93.appsupport@gmail.com" style="color: var(--c-teal); text-decoration: none;">src93.appsupport@gmail.com</a></p>
             <p><strong>Platform:</strong> StockGrid for Android (SRC93-tech)</p>
           </div>
