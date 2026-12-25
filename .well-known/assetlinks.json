@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "com.stockgrid.android",
       "sha256_cert_fingerprints": [
-        "AF:2B:88:76:C7:7E:5D:08:65:C5:55:F5:0F:C5:D0:7B:13:04:DF:7E:F3:C9:A6:19:12:F6:57:9F:EF:C2:A2:EB"
+        "AF:2B:88:76:C7:7E:5D:08:65:C5:55:F5:0F:C5:D0:7B:13:04:DF:7E:F3:C9:A6:19:12:F6:57:9F:EF:C2:A2:EB",
+        "8F:8A:39:0B:A3:1E:63:84:BD:4F:3F:5B:D6:A6:4C:22:40:19:21:7B:F7:16:D3:43:E4:27:59:99:A5:2D:38:0F",
+        "37:5F:69:D5:E3:D5:B5:81:4E:8A:A2:81:B5:50:E2:AA:31:EF:6D:BE:8B:23:FB:0D:2A:F3:3C:B8:84:E0:C2:FB"
       ]
     }
   }
