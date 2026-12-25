@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://ihfuagjmkdjehndmrqnl.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_NoVvBZ3GS4LxmCwDmoAYNg_vj4xNs7k';
+const SUPABASE_URL = 'https://itfvkfcvmlgfaotcwmpp.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_waNGL-PoXcbV7VIE6mKxvA_g-GdNegA';
 
 function getParam(name) {
   const fromHash = new URLSearchParams(window.location.hash.substring(1)).get(name);

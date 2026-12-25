@@ -1,5 +1,5 @@
-const SUPABASE_URL = 'https://ihfuagjmkdjehndmrqnl.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_publishable_NoVvBZ3GS4LxmCwDmoAYNg_vj4xNs7k';
+const SUPABASE_URL = 'https://itfvkfcvmlgfaotcwmpp.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_waNGL-PoXcbV7VIE6mKxvA_g-GdNegA';
 
 // Reads a parameter from the URL fragment (Supabase's own redirect) or the
 // query string (the link in the reset email, which goes straight to this page).
