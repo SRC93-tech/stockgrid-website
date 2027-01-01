@@ -460,7 +460,7 @@
 
         <section id="what-is-deleted">
           <h2><span class="section-num">3</span> What is deleted</h2>
-          <p>Everything your business has in StockGrid:</p>
+          <p>Everything your business has in StockGrid's live service (backup copies expire as described in <a href="#what-is-kept" style="color: var(--c-teal); text-decoration: none; font-weight: 600;">What is kept</a>):</p>
           <ul>
             <li>Every article, size, colour, price and product photo</li>
             <li>All stock history, sales, returns, damaged-goods records and the audit trail</li>
@@ -478,6 +478,9 @@
             <p>We keep a SHA-256 hash of the owner's sign-in email (not the email itself), the business's internal ID and the request and deletion dates. Its only use is to stop the same email getting a second free trial. It contains no business data.</p>
           </div>
           <ul>
+            <li><strong>Backup copies:</strong> we keep encrypted backups so that we can recover from a failure. A deleted business can remain in these backups, including product photos, for up to 60 days after it is erased from the live service. Backups are then deleted. We do not use them to bring back a deleted business.</li>
+            <li><strong>Records held by a linked business:</strong> if your business was linked to a main business, the main business keeps its own stock entries and orders, including those that came from dealing with you.</li>
+            <li><strong>Emails:</strong> emails you sent us, such as a deletion request, and service emails already sent may remain in mailboxes and in our email provider's logs.</li>
             <li><strong>Google Drive backups</strong> you made are stored in <em>your own</em> Google Drive, not by us. Delete them from Google Drive if you no longer want them.</li>
             <li><strong>Google Play purchase records</strong> are held by Google under Google's own policies.</li>
             <li>Our hosting provider keeps routine server logs for a short period. They don't contain your business data.</li>
